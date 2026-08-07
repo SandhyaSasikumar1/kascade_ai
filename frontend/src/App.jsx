@@ -1,5 +1,11 @@
 function App() {
-  return <h1>Kascade</h1>;
+  return (
+    <div className="min-h-screen flex items-center justify-center bg-slate-900">
+      <h1 className="text-5xl font-bold text-violet-400">
+        Kascade
+      </h1>
+    </div>
+  );
 }
 
 export default App;
