@@ -1,0 +1,20 @@
+:root {
+  /* Brand */
+  --primary: #7c3aed;
+  --primary-hover: #6d28d9;
+
+  /* Typography */
+  --font-family: "Inter", sans-serif;
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+
+  /* Shadow */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.15);
+
+  /* Transition */
+  --transition: 0.2s ease-in-out;
+}
